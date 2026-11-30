@@ -61,3 +61,9 @@ Weak topics come from the duel just played, or topics under 60% accuracy overall
 ### Duel winner
 
 Higher score wins; on equal score the faster total time wins (> 0.5 s difference), otherwise a draw.
+
+## AI assistance
+
+- Claude Code (Anthropic): AI coding assistant used throughout development. The team described each feature, reviewed every pull request, tested it on the live app, and decided what to merge.
+- Claude (Anthropic): planning, code review, questionnaire analysis, and drafting the STACK 2026 proposal from the team's own data.
+- Google Gemini API (in the product): transcribes uploaded pages to Markdown + LaTeX and drafts quiz questions, which the uploader reviews before publishing.
